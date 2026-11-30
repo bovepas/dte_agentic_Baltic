@@ -1,0 +1,8 @@
+flask
+pandas
+requests
+pymupdf
+pypdf
+langchain-ollama
+langchain-chroma
+langchain-core
